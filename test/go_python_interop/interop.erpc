@@ -1,0 +1,27 @@
+program interop
+
+enum Color {
+    RED = 1,
+    GREEN,
+    BLUE
+}
+
+struct Nested {
+    int32 x
+    string name
+    binary blob
+    list<uint16> nums
+}
+
+struct Packet {
+    uint32 id
+    Color color
+    Nested nested
+    list<int16> values
+    binary payload
+    string tag
+    bool ok
+    float ratio
+    double score
+    uint32[3] fixed
+}

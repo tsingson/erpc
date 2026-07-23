@@ -37,6 +37,7 @@ set(ERPCGEN_SOURCE
     ${ERPC_ERPCGEN}/src/CGenerator.cpp
     ${ERPC_ERPCGEN}/src/PythonGenerator.cpp
     ${ERPC_ERPCGEN}/src/JavaGenerator.cpp
+    ${ERPC_ERPCGEN}/src/GoGenerator.cpp
     ${ERPC_ERPCGEN}/src/erpcgen.cpp
     ${ERPC_ERPCGEN}/src/ErpcLexer.cpp
     ${ERPC_ERPCGEN}/src/Generator.cpp
@@ -98,6 +99,8 @@ set(ERPCGEN_TEMPLATE_NAMES
     java_const.template
     java_coders.template
     java_client.template
+    go_common.template
+    go_coders.template
 )
 
 # For each name in ERPCGEN_TEMPLATE_NAMES add custom command

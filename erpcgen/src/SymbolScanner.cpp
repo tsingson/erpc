@@ -1727,6 +1727,10 @@ Annotation::program_lang_t SymbolScanner::getAnnotationLang(AstNode *annotation)
         {
             return Annotation::program_lang_t::kJava;
         }
+        else if (lang.compare("go") == 0)
+        {
+            return Annotation::program_lang_t::kGo;
+        }
 
         throw semantic_error(format_string("line %d: Unsupported programming language '%s' specified.",
                                            annotation->getToken().getFirstLine(), lang.c_str()));
